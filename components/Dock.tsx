@@ -4,7 +4,7 @@ import * as Icons from 'lucide-react';
 import { useEffect } from 'react';
 
 export function Dock() {
-  const { modules, openWindow, windows, focusWindow, minimized, } = useOS();
+  const { modules, openWindow, windows, focusWindow } = useOS();
   const installed = modules.filter((m) => m.installed);
 
   useEffect(() => {
